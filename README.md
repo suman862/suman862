@@ -127,7 +127,6 @@ flowchart TD
     L --> M
 ```
 
-<sub>Architecture overview based on the project's current model and service components. Update the connections if the deployed request flow changes.</sub>
 
 ---
 
