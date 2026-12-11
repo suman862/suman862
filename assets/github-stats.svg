@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="920" height="360" viewBox="0 0 920 360">
+    <rect width="920" height="360" rx="16" fill="#0D1117"/>
+    <rect x="1" y="1" width="918" height="358" rx="16"
+          fill="none" stroke="#30363D"/>
+
+    <style>
+      .title {fill:#F0F6FC;font:bold 22px Arial}
+      .label {fill:#C9D1D9;font:14px Arial}
+      .number {fill:#58A6FF;font:bold 27px Arial}
+      .small {fill:#8B949E;font:12px Arial}
+    </style>
+
+    <text x="30" y="42" class="title">GitHub Overview</text>
+    <text x="30" y="67" class="small">
+      github.com/suman862
+    </text>
+
+    <text x="30" y="119" class="number">
+      16
+    </text>
+    <text x="30" y="141" class="label">Public repositories</text>
+
+    <text x="245" y="119" class="number">6</text>
+    <text x="245" y="141" class="label">Total stars</text>
+
+    <text x="30" y="207" class="number">8</text>
+    <text x="30" y="229" class="label">Followers</text>
+
+    <text x="245" y="207" class="number">0</text>
+    <text x="245" y="229" class="label">Repository forks</text>
+
+    <text x="490" y="119" class="title" font-size="17">
+      Languages
+    </text>
+
+    
+        <text x="490" y="174" class="label">C</text>
+        <rect x="610" y="162" width="250"
+              height="9" rx="4" fill="#263449"/>
+        <rect x="610" y="162" width="198.41"
+              height="9" rx="4" fill="#58A6FF"/>
+        <text x="880" y="174" class="small" text-anchor="end">
+          79.4%
+        </text>
+        
+        <text x="490" y="201" class="label">Roff</text>
+        <rect x="610" y="189" width="250"
+              height="9" rx="4" fill="#263449"/>
+        <rect x="610" y="189" width="29.94"
+              height="9" rx="4" fill="#58A6FF"/>
+        <text x="880" y="201" class="small" text-anchor="end">
+          12.0%
+        </text>
+        
+        <text x="490" y="228" class="label">Jupyter Notebook</text>
+        <rect x="610" y="216" width="250"
+              height="9" rx="4" fill="#263449"/>
+        <rect x="610" y="216" width="10.33"
+              height="9" rx="4" fill="#58A6FF"/>
+        <text x="880" y="228" class="small" text-anchor="end">
+          4.1%
+        </text>
+        
+        <text x="490" y="255" class="label">C++</text>
+        <rect x="610" y="243" width="250"
+              height="9" rx="4" fill="#263449"/>
+        <rect x="610" y="243" width="6.13"
+              height="9" rx="4" fill="#58A6FF"/>
+        <text x="880" y="255" class="small" text-anchor="end">
+          2.5%
+        </text>
+        
+        <text x="490" y="282" class="label">Shell</text>
+        <rect x="610" y="270" width="250"
+              height="9" rx="4" fill="#263449"/>
+        <rect x="610" y="270" width="1.57"
+              height="9" rx="4" fill="#58A6FF"/>
+        <text x="880" y="282" class="small" text-anchor="end">
+          0.6%
+        </text>
+        
+        <text x="490" y="309" class="label">Python</text>
+        <rect x="610" y="297" width="250"
+              height="9" rx="4" fill="#263449"/>
+        <rect x="610" y="297" width="1.29"
+              height="9" rx="4" fill="#58A6FF"/>
+        <text x="880" y="309" class="small" text-anchor="end">
+          0.5%
+        </text>
+        
+
+    <text x="30" y="326" class="small">
+      Updated: 2026-12-11 06:34 UTC
+    </text>
+    <text x="890" y="326" class="small" text-anchor="end">
+      Generated from GitHub public data
+    </text>
+    </svg>
+    
