@@ -135,7 +135,7 @@ flowchart TD
 <!--                  RESEARCH SHOWCASE                    -->
 <!-- ===================================================== -->
 
-## 🔬 Research
+##  Research
 
 ### Continual Panoptic Segmentation with Visual Memory Bank
 
