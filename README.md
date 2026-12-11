@@ -194,9 +194,6 @@ flowchart TD
   <img src="https://img.shields.io/badge/ECLIPSE_Research_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="ECLIPSE Research Repository"/>
 </a>
 
-### Research Visualizations
-
-ssets/visual-memory-architecture.png` — actual visual memory architecture.
 
 <!--
 Enable this section after adding the actual image files.
