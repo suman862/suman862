@@ -1,127 +1,202 @@
 
+
 <h1 align="center">Suman Khatri</h1>
 
+<h3 align="center">
+  AI/ML Engineer · Computer Vision Researcher
+</h3>
+
 <p align="center">
-  <strong>AI/ML Engineer · Computer Vision Researcher</strong>
-  <br/>
-  Continual Learning · Multimodal AI · AI Systems Engineering
+  <strong>Continual Learning · Multimodal AI · AI Systems Engineering</strong>
 </p>
 
 <p align="center">
   <a href="https://github.com/suman862">
-    <img src="https://img.shields.io/badge/GitHub-suman862-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
   </a>
   <a href="mailto:suman21khatri@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Nepal-2563EB?style=for-the-badge" alt="Location: Nepal"/>
+  <img src="https://img.shields.io/badge/Nepal-2563EB?style=for-the-badge" />
 </p>
 
 ---
 
-## About Me
+<!-- ================= ABOUT ================= -->
 
-I am an AI/ML Engineer and Applied AI Researcher pursuing an **MSc in Applied Artificial Intelligence (Master by Research)** at **Madan Bhandari University of Science and Technology (MBUST), Nepal**.
+##  About Me
 
-My work focuses on computer vision research and building practical AI systems, particularly multimodal inference platforms integrating language, vision, and audio models.
+-  MSc Applied Artificial Intelligence (Master by Research) — MBUST, Nepal
+-  Researching continual learning and computer vision.
+-  Building multimodal AI inference systems.
+-  Interested in vision-language models, generative AI and world models.
 
-With an academic background in Physics and a specialization in Applied AI, I am interested in developing intelligent systems that connect foundational research with real-world applications.
 
-- **Primary focus:** Computer Vision and Continual Learning
-- **Engineering focus:** Multimodal AI and Model Deployment
-- **Research interests:** Vision-Language Models, Generative Models, and World Models
+---
 
-## Research
+<!-- ================= TECH STACK ================= -->
 
-### Continual Panoptic Segmentation with Visual Memory Bank
+## 🛠️ Technology Stack
 
-**MSc Thesis · MBUST · Ongoing**
+<p align="center">
+  <strong>Programming & Development</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github" />
+</p>
 
-Investigating visual memory mechanisms for continual panoptic segmentation, focusing on mitigating catastrophic forgetting while learning new semantic classes.
+<p align="center">
+  <strong>Deep Learning & Computer Vision</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Detectron2-252525?style=flat-square" />
+  <img src="https://img.shields.io/badge/Mask2Former-252525?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+</p>
 
-**Research directions**
-- Continual and Incremental Learning
-- Stability–Plasticity Trade-off
-- Catastrophic Forgetting
-- Visual Memory Mechanisms
-- Visual Prompt Tuning
-- Panoptic Segmentation and Dense Prediction
+<p align="center">
+  <strong>AI Engineering & Infrastructure</strong>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/vLLM-FF6F00?style=flat-square" />
+  <img src="https://img.shields.io/badge/NVIDIA_Triton-76B900?style=flat-square" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" />
+</p>
 
-**Research interests**
+---
 
-Computer Vision · Multimodal Foundation Models · Vision-Language Models · Diffusion Models · Flow Matching · World Models
+<!-- ================= FEATURED PROJECTS ================= -->
 
-## Featured Projects
+##  Featured Projects
 
-### [FutureMachine AI Platform](https://github.com/suman862/FutureMachine-AI-Platform)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A multimodal AI inference platform integrating language, vision, and audio models through a unified inference architecture.
+### FutureMachine AI Platform
 
-**Technologies:** Python · FastAPI · Docker · Kubernetes · vLLM · NVIDIA Triton
+A multimodal inference platform integrating language, vision and audio models.
+
+**Technology**
+
+- Python
+- FastAPI
+- vLLM
+- NVIDIA Triton
+- Docker
+- Kubernetes
+
+<p>
+<a href="https://github.com/suman862/FutureMachine-AI-Platform">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
 
 ### Continual Panoptic Segmentation
 
-Ongoing research project exploring visual memory mechanisms for knowledge retention in incremental panoptic segmentation.
+Ongoing MSc research investigating visual memory mechanisms for mitigating catastrophic forgetting in incremental panoptic segmentation.
 
-**Technologies:** Python · PyTorch · Detectron2 · Mask2Former
+**Research**
 
-## Technical Skills
+- Continual Learning
+- Visual Memory
+- Visual Prompt Tuning
+- Panoptic Segmentation
 
-### Programming and Development
 <p>
-  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github" alt="Python, Linux, Bash, Git and GitHub"/>
+  <img src="https://img.shields.io/badge/Research-Ongoing-blue?style=for-the-badge" />
 </p>
 
-### Deep Learning and Computer Vision
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch and OpenCV"/>
-</p>
-
-PyTorch · Torchvision · Detectron2 · Mask2Former · Hugging Face Transformers
-
-### Multimodal AI and Model Inference
-
-vLLM · NVIDIA Triton · Whisper · Vision Models · Language Models · REST APIs
-
-### AI Engineering and Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes,linux,git" alt="FastAPI, Docker, Kubernetes, Linux and Git"/>
-</p>
-
-FastAPI · Docker · Kubernetes · Linux · Model Serving · API Development
-
-### Research Areas
-
-Continual Learning · Panoptic Segmentation · Visual Memory · Vision-Language Models · Diffusion Models · Flow Matching
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="./assets/github-stats.svg" width="100%" alt="GitHub profile statistics"/>
-</p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="GitHub contribution calendar"/>
-</p>
-
-## Education
-
-**MSc Applied Artificial Intelligence (Master by Research)**  
-Madan Bhandari University of Science and Technology, Nepal  
-2025 – Present · Thesis in progress
-
-**BSc Physics**  
-Amrit Science Campus, Nepal
+</td>
+</tr>
+</table>
 
 ---
+
+<!-- ================= ARCHITECTURE ================= -->
+
+##  Multimodal AI Engineering
+
+An overview of the multimodal inference architecture explored in FutureMachine.
+
+```mermaid
+flowchart TD
+    A[User Request] --> B[FastAPI Gateway]
+
+    B --> C[Language]
+    B --> D[Vision]
+    B --> E[Audio]
+
+    C --> F[vLLM]
+    D --> G[Vision Model]
+    E --> H[Whisper]
+
+    F --> I[Inference Response]
+    G --> I
+    H --> I
+```
+
+---
+
+<!-- ================= RESEARCH ================= -->
+
+##  Research Focus
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Continual_Learning-2563EB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Computer_Vision-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Visual_Memory-0891B2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Vision--Language_Models-DB2777?style=flat-square" />
+  <img src="https://img.shields.io/badge/Diffusion_Models-059669?style=flat-square" />
+  <img src="https://img.shields.io/badge/Flow_Matching-D97706?style=flat-square" />
+  <img src="https://img.shields.io/badge/World_Models-475569?style=flat-square" />
+</p>
+
+**Current research:** Continual Panoptic Segmentation with Visual Memory Bank.
+
+**Research objective:** Investigating mechanisms for retaining previously learned visual knowledge while learning new classes.
+
+---
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+##  GitHub Statistics
+
+<p align="center">
+  <img src="./assets/github-stats.svg" width="100%" alt="GitHub statistics" />
+</p>
+
+##  Contribution Activity
+
+<p align="center">
+  <img src="./assets/contributions.svg" width="100%" alt="GitHub contribution calendar" />
+</p>
+
+---
+
+<!-- ================= EDUCATION ================= -->
+
+##  Education
+
+| Degree | Institution |
+|---|---|
+| MSc Applied Artificial Intelligence (Master by Research) | MBUST, Nepal |
+| BSc Physics | Amrit Science Campus, Nepal |
+
+---
+
+<!-- ================= FOOTER ================= -->
 
 <p align="center">
   <strong>Building intelligent systems. Advancing applied AI research.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/suman862">GitHub</a> ·
+  <a href="https://github.com/suman862">GitHub</a>
+  ·
   <a href="mailto:suman21khatri@gmail.com">Email</a>
 </p>
