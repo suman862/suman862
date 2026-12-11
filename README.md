@@ -196,10 +196,7 @@ flowchart TD
 
 ### Research Visualizations
 
-Add genuine experiment images when available:
-
-- `assets/panoptic-results.png` — input, ground truth, and predicted segmentation.
-- `assets/visual-memory-architecture.png` — actual visual memory architecture.
+ssets/visual-memory-architecture.png` — actual visual memory architecture.
 
 <!--
 Enable this section after adding the actual image files.
