@@ -1,10 +1,21 @@
-# Suman Khatri
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AI%2FML-Engineer-2563eb?style=for-the-badge](https://img.shields.io/badge/AI%2FML-Engineer-2563eb?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Applied-AI_Researcher-16865b?style=for-the-badge](https://img.shields.io/badge/Applied-AI_Researcher-16865b?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Nepal-181717?style=for-the-badge](https://img.shields.io/badge/Nepal-181717?style=for-the-badge)" /> \</p>
+<h1 align="center">Suman Khatri</h1>
 
-\<p align="center">   \<a href="[https://github.com/suman862](https://github.com/suman862)">     \<img src="[https://img.shields.io/badge/GitHub-suman862-181717?style=flat&logo=github](https://img.shields.io/badge/GitHub-suman862-181717?style=flat\&logo=github)" />   \</a>   \<a href="mailto\:suman21khatri\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=flat\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <strong>AI/ML Engineer · Applied AI Researcher</strong>
+  <br/>
+  Computer Vision · Continual Learning · Multimodal AI Systems
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=suman862&label=PROFILE+VIEWS&color=2563eb&style=flat-square](https://komarev.com/ghpvc/?username=suman862\&label=PROFILE+VIEWS\&color=2563eb\&style=flat-square)" /> \</p>
+<p align="center">
+  <a href="https://github.com/suman862">
+    <img src="https://img.shields.io/badge/GitHub-suman862-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="mailto:suman21khatri@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://img.shields.io/badge/Location-Nepal-2563EB?style=for-the-badge" alt="Nepal"/>
+</p>
 
 ---
 
@@ -12,13 +23,13 @@
 
 AI/ML Engineer and Applied AI Researcher pursuing an MSc in Applied Artificial Intelligence at **Madan Bhandari University of Science and Technology (MBUST), Nepal**.
 
-Focused on building multimodal AI inference systems and researching continual learning for computer vision.
+Building multimodal AI inference systems and researching continual learning for computer vision.
 
 ## Research
 
 **Continual Panoptic Segmentation with Visual Memory Bank**
 
-MSc Thesis · MBUST · Ongoing
+MSc Thesis · MBUST · In Progress
 
 - Continual Learning
 - Catastrophic Forgetting
@@ -26,7 +37,9 @@ MSc Thesis · MBUST · Ongoing
 - Visual Prompt Tuning
 - Dense Visual Prediction
 
-**Research interests:** Computer Vision · Multimodal Foundation Models · Diffusion · Flow Matching · World Models
+**Research Interests**
+
+Computer Vision · Multimodal Foundation Models · Diffusion Models · Flow Matching · World Models
 
 ---
 
@@ -34,66 +47,70 @@ MSc Thesis · MBUST · Ongoing
 
 **AI & Deep Learning**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,pytorch](https://skillicons.dev/icons?i=python,pytorch)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch" alt="Python and PyTorch"/>
+</p>
 
 **AI Engineering & Infrastructure**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,docker,kubernetes,linux,git,github](https://skillicons.dev/icons?i=fastapi,docker,kubernetes,linux,git,github)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes,linux,git,github" alt="FastAPI, Docker, Kubernetes, Linux, Git and GitHub"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/vLLM-FF6F00?style=flat-square](https://img.shields.io/badge/vLLM-FF6F00?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/NVIDIA_Triton-76B900?style=flat-square](https://img.shields.io/badge/NVIDIA_Triton-76B900?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-005571?style=flat-square](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/vLLM-FF6F00?style=flat-square" alt="vLLM"/>
+  <img src="https://img.shields.io/badge/NVIDIA_Triton-76B900?style=flat-square" alt="NVIDIA Triton"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs"/>
+</p>
 
 ---
 
-## Featured Work
+## Featured Projects
 
 ### [FutureMachine AI Platform](https://github.com/suman862/FutureMachine-AI-Platform)
 
 Multimodal inference platform integrating language, vision, and audio models.
 
-`Python` `FastAPI` `Docker` `Kubernetes` `vLLM` `Triton`
+`Python` `FastAPI` `Docker` `Kubernetes` `vLLM` `NVIDIA Triton`
 
 ### Continual Panoptic Segmentation
 
-Ongoing master's research investigating visual memory mechanisms for reducing catastrophic forgetting in incremental panoptic segmentation.
+Ongoing master's research investigating visual memory mechanisms to mitigate catastrophic forgetting in incremental panoptic segmentation.
 
 `PyTorch` `Computer Vision` `Continual Learning`
 
 ---
 
-## GitHub Analytics
+## GitHub Statistics
 
-\<p align="center">
-&#x20; \<a href="[https://gitshine.com/stats/suman862](https://gitshine.com/stats/suman862)">
-&#x20;   \<img src="[https://gitshine.com/card/suman862](https://gitshine.com/card/suman862)" width="100%" alt="GitHub Statistics and Contribution Analytics" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="./assets/github-stats.svg" width="100%" alt="GitHub profile statistics"/>
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img src="./assets/contributions.svg" width="100%" alt="GitHub contribution calendar"/>
+</p>
 
 ---
 
 ## Education
 
-**MSc Applied Artificial Intelligence (Master by Research)**
-Madan Bhandari University of Science and Technology, Nepal
+**MSc Applied Artificial Intelligence (Master by Research)**  
+Madan Bhandari University of Science and Technology · Nepal
 
-**BSc Physics**
-Amrit Science Campus, Nepal
+**BSc Physics**  
+Amrit Science Campus · Nepal
 
 ---
 
-\<p align="center">
-&#x20; \<b>Building intelligent systems. Exploring the frontiers of AI.\</b>
-\</p>
+<p align="center">
+  <strong>Building intelligent systems. Exploring the frontiers of AI.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/suman862](https://github.com/suman862)">GitHub\</a> ·
-&#x20; \<a href="mailto\:suman21khatri\@gmail.com">Email\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/suman862">GitHub</a> ·
+  <a href="mailto:suman21khatri@gmail.com">Email</a>
+</p>
