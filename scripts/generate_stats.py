@@ -108,7 +108,31 @@ def fetch_contributions():
         raise RuntimeError("Contribution data unavailable")
 
     return user["contributionsCollection"]["contributionCalendar"]
+def fetch_total_pull_requests():
+    query = """
+    query($searchQuery: String!) {
+      search(query: $searchQuery, type: ISSUE, first: 1) {
+        issueCount
+      }
+    }
+    """
 
+    result = api_post(
+        "https://api.github.com/graphql",
+        {
+            "query": query,
+            "variables": {
+                "searchQuery": "author:suman862 type:pr"
+            },
+        },
+    )
+
+    if result.get("errors"):
+        raise RuntimeError(
+            f"GitHub PR query failed: {result['errors']}"
+        )
+
+    return result["data"]["search"]["issueCount"]
 
 def generate_stats(user, repositories):
     stars = sum(repo["stargazers_count"] for repo in repositories)
