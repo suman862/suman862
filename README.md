@@ -241,18 +241,18 @@ Enable this section after adding the actual image files.
 <!--                  GITHUB STATISTICS                    -->
 <!-- ===================================================== -->
 
+
+<!-- ===================================================== -->
+<!--                  GITHUB STATISTICS                    -->
+<!-- ===================================================== -->
+
 ## GitHub Statistics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=suman862&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent"
-    height="180"
-    alt="GitHub statistics including commits, pull requests and contributions"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=suman862&layout=compact&theme=transparent"
-    height="180"
-    alt="Most used programming languages"
+    src="./assets/github-stats.svg"
+    width="100%"
+    alt="GitHub Profile Statistics"
   />
 </p>
 
@@ -260,11 +260,14 @@ Enable this section after adding the actual image files.
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=suman862&theme=github-compact&hide_border=true"
+    src="./assets/contributions.svg"
     width="100%"
-    alt="GitHub contribution activity graph"
+    alt="GitHub Contribution Calendar"
   />
 </p>
+
+---
+
 
 ### Contribution Streak
 
