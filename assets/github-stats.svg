@@ -38,7 +38,7 @@
         <text x="490" y="174" class="label">C</text>
         <rect x="610" y="162" width="250"
               height="9" rx="4" fill="#263449"/>
-        <rect x="610" y="162" width="198.41"
+        <rect x="610" y="162" width="198.40"
               height="9" rx="4" fill="#58A6FF"/>
         <text x="880" y="174" class="small" text-anchor="end">
           79.4%
@@ -83,7 +83,7 @@
         <text x="490" y="309" class="label">Python</text>
         <rect x="610" y="297" width="250"
               height="9" rx="4" fill="#263449"/>
-        <rect x="610" y="297" width="1.29"
+        <rect x="610" y="297" width="1.31"
               height="9" rx="4" fill="#58A6FF"/>
         <text x="880" y="309" class="small" text-anchor="end">
           0.5%
@@ -91,7 +91,7 @@
         
 
     <text x="30" y="326" class="small">
-      Updated: 2026-12-11 07:03 UTC
+      Updated: 2026-12-12 14:49 UTC
     </text>
     <text x="890" y="326" class="small" text-anchor="end">
       Generated from GitHub public data
